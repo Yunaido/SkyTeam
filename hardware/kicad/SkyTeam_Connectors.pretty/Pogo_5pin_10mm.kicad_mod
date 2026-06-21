@@ -1,0 +1,31 @@
+(footprint "Pogo_5pin_10mm" (version 20240108)
+  (generator "KiCAD")
+  (layer "F.Cu")
+  (descr "5-pin magnetic pogo connector with 10mm diameter SMD pads and 12mm pitch")
+  (tags "pogo connector magnetic 5pin")
+  (attr smd)
+  
+  (fp_text reference "REF**" (at 24 -8) (layer "F.SilkS")
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp "ref")
+  )
+  
+  (fp_text value "Pogo_5pin_10mm" (at 24 8) (layer "F.Fab")
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp "val")
+  )
+  
+  (fp_rect (start -6.5 -6.5) (end 60.5 6.5)
+    (stroke (width 0.12)) (fill none) (layer "F.SilkS") (tstamp "silkscreen")
+  )
+  
+  (fp_rect (start -5.75 -5.75) (end 59.75 5.75)
+    (stroke (width 0.05)) (fill none) (layer "F.CrtYd") (tstamp "courtyard")
+  )
+  
+  (pad "1" smd circle (at 0 0) (size 2 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "pad1"))
+  (pad "2" smd circle (at 12 0) (size 2 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "pad2"))
+  (pad "3" smd circle (at 24 0) (size 2 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "pad3"))
+  (pad "4" smd circle (at 36 0) (size 2 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "pad4"))
+  (pad "5" smd circle (at 48 0) (size 2 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "pad5"))
+)
